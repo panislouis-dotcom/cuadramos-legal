@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad — Cuadramos</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+  :root {
+    --blue: #2563EB;
+    --blue-dark: #1E40AF;
+    --blue-light: #DBEAFE;
+    --text: #111827;
+    --text-muted: #6B7280;
+    --bg: #F9FAFB;
+    --white: #FFFFFF;
+    --border: #E5E7EB;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  header {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #7EC8F8, #2563EB, #1E40AF);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo svg { width: 24px; height: 24px; }
+
+  header h1 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--blue);
+  }
+
+  header span {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-weight: 400;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  .hero {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px;
+    margin-bottom: 32px;
+    text-align: center;
+  }
+
+  .hero h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 8px;
+  }
+
+  .hero p {
+    color: var(--text-muted);
+    font-size: 15px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+  }
+
+  .section {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 16px;
+  }
+
+  .section h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .section h3::before {
+    content: '';
+    display: block;
+    width: 4px;
+    height: 20px;
+    background: var(--blue);
+    border-radius: 2px;
+  }
+
+  .section p {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .section p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  ul li {
+    color: var(--text-muted);
+    font-size: 15px;
+    padding: 6px 0 6px 20px;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--blue);
+    font-weight: 700;
+  }
+
+  .highlight {
+    background: var(--blue-light);
+    border-left: 3px solid var(--blue);
+    border-radius: 0 8px 8px 0;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+
+  .highlight p {
+    color: var(--blue-dark);
+    font-weight: 500;
+    margin: 0;
+  }
+
+  .contact-card {
+    background: var(--blue);
+    border-radius: 16px;
+    padding: 32px;
+    text-align: center;
+    color: var(--white);
+  }
+
+  .contact-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .contact-card p {
+    opacity: 0.85;
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .contact-card a {
+    display: inline-block;
+    background: var(--white);
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--text-muted);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+    margin-top: 16px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <svg viewBox="0 0 76 76" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 61 30 Q 61 15 50 15 L 22 15 Q 14 15 14 23 L 14 53 Q 14 61 22 61 L 50 61 Q 61 61 61 46"
+        stroke="white" stroke-width="11" stroke-linecap="butt" fill="none"/>
+    </svg>
+  </div>
+  <div>
+    <h1>Cuadramos</h1>
+    <span>Divide gastos sin complicaciones</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="hero">
+    <div class="badge">Última actualización: Marzo 2026</div>
+    <h2>Política de Privacidad</h2>
+    <p>Tu privacidad es importante para nosotros. Esta política explica cómo Cuadramos recopila, usa y protege tu información personal.</p>
+  </div>
+
+  <div class="section">
+    <h3>Información que recopilamos</h3>
+    <p>Cuadramos recopila únicamente la información necesaria para brindarte el servicio:</p>
+    <ul>
+      <li><strong>Información de cuenta:</strong> nombre, número de teléfono o correo electrónico (según el método de registro que elijas)</li>
+      <li><strong>Datos de grupos y gastos:</strong> nombres de grupos, descripciones de gastos, montos y divisiones que tú registras</li>
+      <li><strong>Información de pago (SPEI):</strong> tu CLABE interbancaria, solo visible para los miembros de tus grupos</li>
+      <li><strong>Datos de uso:</strong> información técnica sobre cómo usas la app para mejorar el servicio</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>Cómo usamos tu información</h3>
+    <p>Usamos tu información exclusivamente para:</p>
+    <ul>
+      <li>Crear y gestionar tu cuenta en Cuadramos</li>
+      <li>Permitirte crear grupos, registrar gastos y calcular deudas</li>
+      <li>Facilitar las liquidaciones entre miembros de un grupo</li>
+      <li>Enviarte notificaciones relacionadas con tu cuenta y grupos</li>
+      <li>Mejorar la funcionalidad y rendimiento de la app</li>
+      <li>Cumplir con obligaciones legales aplicables</li>
+    </ul>
+    <div class="highlight">
+      <p>⚡ Cuadramos nunca vende tu información personal a terceros ni la usa para publicidad.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Compartir información</h3>
+    <p>Tu información solo se comparte en los siguientes casos:</p>
+    <ul>
+      <li><strong>Con miembros de tus grupos:</strong> nombre, foto de perfil y CLABE (si la proporcionas) son visibles para las personas en tus grupos</li>
+      <li><strong>Proveedores de servicio:</strong> utilizamos Supabase para almacenamiento de datos y Twilio para envío de SMS, bajo acuerdos de confidencialidad estrictos</li>
+      <li><strong>Requerimientos legales:</strong> si una autoridad competente lo requiere conforme a la ley aplicable</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>Seguridad de tus datos</h3>
+    <p>Implementamos medidas de seguridad técnicas y organizativas para proteger tu información:</p>
+    <ul>
+      <li>Cifrado en tránsito mediante HTTPS/TLS</li>
+      <li>Autenticación segura con OTP (contraseña de un solo uso) o Google OAuth</li>
+      <li>Políticas de seguridad a nivel de fila (RLS) en nuestra base de datos</li>
+      <li>Acceso restringido a datos por parte de nuestro equipo</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>Retención de datos</h3>
+    <p>Conservamos tu información mientras tengas una cuenta activa en Cuadramos. Si decides eliminar tu cuenta, borraremos tus datos personales dentro de los 30 días siguientes a tu solicitud, excepto cuando la ley nos obligue a conservarlos por un período mayor.</p>
+  </div>
+
+  <div class="section">
+    <h3>Tus derechos</h3>
+    <p>Como usuario de Cuadramos, tienes derecho a:</p>
+    <ul>
+      <li><strong>Acceder</strong> a la información que tenemos sobre ti</li>
+      <li><strong>Corregir</strong> datos incorrectos o desactualizados</li>
+      <li><strong>Eliminar</strong> tu cuenta y datos asociados</li>
+      <li><strong>Portar</strong> tus datos en un formato legible</li>
+      <li><strong>Oponerte</strong> al procesamiento de tus datos en ciertos casos</li>
+    </ul>
+    <p>Para ejercer cualquiera de estos derechos, contáctanos en pantech.mexico@gmail.com</p>
+  </div>
+
+  <div class="section">
+    <h3>Menores de edad</h3>
+    <p>Cuadramos no está dirigido a personas menores de 13 años. No recopilamos intencionalmente información de menores. Si eres padre o tutor y crees que tu hijo ha proporcionado información personal, contáctanos para eliminarla.</p>
+  </div>
+
+  <div class="section">
+    <h3>Cambios a esta política</h3>
+    <p>Podemos actualizar esta política de privacidad ocasionalmente. Te notificaremos de cambios significativos a través de la app o por correo electrónico. El uso continuado de Cuadramos después de los cambios constituye tu aceptación de la nueva política.</p>
+  </div>
+
+  <div class="contact-card">
+    <h3>¿Tienes preguntas?</h3>
+    <p>Estamos aquí para ayudarte con cualquier duda sobre tu privacidad y datos.</p>
+    <a href="mailto:pantech.mexico@gmail.com">pantech.mexico@gmail.com</a>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Cuadramos · Louis Panis · Saltillo, Coahuila, México<br>
+  <small>Esta política aplica para la aplicación móvil Cuadramos disponible en App Store.</small>
+</footer>
+
+</body>
+</html>
